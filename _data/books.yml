@@ -1,0 +1,9 @@
+# Books, newest first. Rendered by _includes/publication.html in the "Books"
+# section at the bottom of /publications (not on the home page).
+# Same fields as publications.yml; "pending" shows a greyed-out placeholder.
+
+- title: "Kterak se Cihlářovi dostali do Bosonoh: Rodinná historie napříč stoletími"
+  authors: [Martin Beneš]
+  venue: Monograph on family history
+  pdf: pending   # odkaz na release se zkrácenou online verzí (cihlari_1-3.pdf)
+  bib: benes2026kterak

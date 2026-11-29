@@ -28,6 +28,19 @@ title: Publications
 				<br />
 			</div>
 
+			<div class="row">
+				<h2 class="section-header">Books</h2>
+				<hr class="section-separator" />
+				<div class="tile-list">
+
+					{% for pub in site.data.books %}
+					{% include publication.html pub=pub %}
+					{% endfor %}
+
+				</div>
+				<br />
+			</div>
+
 		</div>
 	</div>
 </div>

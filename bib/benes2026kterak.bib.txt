@@ -1,0 +1,9 @@
+@book{benes2026kterak,
+  title = {Kterak se {C}ihl{\'a}{\v{r}}ovi dostali do {B}osonoh: Rodinn{\'a} historie nap{\v{r}}{\'\i}{\v{c}} stolet{\'\i}mi},
+  author = {Bene{\v{s}}, Martin},
+  year = {2026},
+  publisher = {Martin Bene{\v{s}}},
+  isbn = {978-80-11-09634-2},
+  address = {Tetčice}
+  language = {czech}
+}
