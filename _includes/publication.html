@@ -19,6 +19,7 @@
 	{% endif %}
 	<span class="pub-sep" aria-hidden="true">|</span>
 	{% include pub-link.html url=pub.publisher icon="fa-solid fa-building-columns" label="Publisher" %}
+	{% include pub-link.html url=pub.catalog icon="fa-solid fa-landmark" label="Catalog" %}
 	{% include pub-link.html url=pub.proceedings icon="fa-solid fa-book" label="Proceedings" %}
 	{% include pub-link.html url=pub.openreview icon="fa-regular fa-comments" label="OpenReview" %}
 	<a href="/bib/{{ pub.bib }}.bib.txt" target="_blank" rel="noopener noreferrer nofollow" class="pub-link js-bibtex" aria-expanded="false"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> BibTeX</a>

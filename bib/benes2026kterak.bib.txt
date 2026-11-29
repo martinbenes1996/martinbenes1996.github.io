@@ -4,6 +4,6 @@
   year = {2026},
   publisher = {Martin Bene{\v{s}}},
   isbn = {978-80-11-09634-2},
-  address = {Tetčice}
+  address = {Tetčice},
   language = {czech}
 }
