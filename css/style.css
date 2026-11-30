@@ -1,6 +1,9 @@
 
 html {
     font-family: Helvetica, Arial, sans-serif;
+    /* reserve the scrollbar track on every page, so long pages (Publications)
+       don't shift or resize the layout relative to short ones */
+    scrollbar-gutter: stable;
 }
 
 div.main {
