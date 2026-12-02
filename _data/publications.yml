@@ -19,7 +19,7 @@
   venue: NeurIPS 2026
   pdf: https://informationsecurity.uibk.ac.at/pdfs/BB2026_NEURIPS.pdf
   code: https://github.com/uibk-uncover/vcms
-  # poster: https://icml.cc/media/PosterPDFs/ICML%202025/43686.png?t=1752054396.0939872
+  poster: https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149566.png
   slides: https://neurips.cc/media/neurips-2026/Slides/149566.pdf
   publisher: https://neurips.cc/virtual/2026/loc/sydney/poster/149566
   video: https://www.youtube.com/watch?v=JNzXuK37clI
@@ -41,7 +41,7 @@
   venue: ICML 2025
   pdf: https://arxiv.org/pdf/2412.15032
   code: https://github.com/forever208/dctdiff
-  poster: https://icml.cc/media/PosterPDFs/ICML%202025/43686.png?t=1752054396.0939872
+  poster: https://icml.cc/media/PosterPDFs/ICML%202025/43686.png
   slides: https://icml.cc/media/icml-2025/Slides/43686.pdf
   publisher: https://icml.cc/virtual/2025/poster/43686
   proceedings: https://proceedings.mlr.press/v267/ning25c.html
