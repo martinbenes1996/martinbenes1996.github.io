@@ -17,7 +17,7 @@
 - title: Variational cover modification steganography
   authors: [Martin Beneš, Rainer Böhme]
   venue: NeurIPS 2026
-  pdf: https://informationsecurity.uibk.ac.at/pdfs/BB2026_NEURIPS.pdf
+  pdf: https://openreview.net/pdf?id=pAhg9hlxJV
   code: https://github.com/uibk-uncover/vcms
   poster: https://neurips.cc/media/PosterPDFs/NeurIPS%202026/149566.png
   slides: https://neurips.cc/media/neurips-2026/Slides/149566.pdf
@@ -39,7 +39,7 @@
 - title: "DCTdiff: Intriguing properties of image generative modeling in the DCT space"
   authors: [Mang Ning, Mingxiao Li, Jianlin Su, Haozhe Jia, Lanmiao Liu, Martin Beneš, Wenshuo Chen, Albert Ali Salah, Itir Önal Ertugrul]
   venue: ICML 2025
-  pdf: https://arxiv.org/pdf/2412.15032
+  pdf: https://openreview.net/pdf?id=vDoAA8xKXL
   code: https://github.com/forever208/dctdiff
   poster: https://icml.cc/media/PosterPDFs/ICML%202025/43686.png
   slides: https://icml.cc/media/icml-2025/Slides/43686.pdf
