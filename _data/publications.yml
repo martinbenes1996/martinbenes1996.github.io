@@ -3,7 +3,7 @@
 #
 # Authors are full names; the include abbreviates given names to initials
 # and highlights "Martin Beneš".
-# Link fields (pdf, code, video, publisher, proceedings, openreview) take a URL,
+# Link fields (pdf, code, demo, video, publisher, proceedings, openreview) take a URL,
 # or "pending" to show a greyed-out "In preparation" placeholder.
 
 - title: Steganalysis exploiting JPEG block padding
@@ -11,6 +11,7 @@
   venue: IEEE WIFS 2026
   pdf: pending
   code: https://github.com/uibk-uncover/JPA
+  demo: https://informationsecurity.uibk.ac.at/assets/artefacts/JPA.html
   publisher: pending
   bib: benes2026steganalysis
 
@@ -25,8 +26,6 @@
   video: https://www.youtube.com/watch?v=JNzXuK37clI
   openreview: https://openreview.net/forum?id=pAhg9hlxJV
   bib: benes2026variational
-
-
 
 - title: Automating color image steganography research from first principles
   authors: [Martin Beneš, Rainer Böhme]

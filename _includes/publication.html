@@ -11,6 +11,7 @@
 	<span class="text-muted">{{ pub.venue }}</span><br />
 	{% include pub-link.html url=pub.pdf icon="fa-regular fa-file-pdf" label="PDF" %}
 	{% include pub-link.html url=pub.code icon="fa-brands fa-github" label="Code" %}
+	{% include pub-link.html url=pub.demo icon="fa-solid fa-flask" label="Demo" %}
 	{% if pub.video or pub.poster or pub.slides %}
 	<span class="pub-sep" aria-hidden="true">|</span>
 	{% include pub-link.html url=pub.video icon="fa-brands fa-youtube" label="Video" %}
