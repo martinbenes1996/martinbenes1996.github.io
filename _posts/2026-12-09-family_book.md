@@ -4,7 +4,7 @@ title:      How I wrote a book about my family history
 subtitle:   Parish registers, a forgotten brother, and a mysterious grave
 title_cs:   Kterak jsem napsal knihu o historii své rodiny
 subtitle_cs: Matriky, zapomenutý bratr a záhadný hrob
-date:       2026-12-10
+date:       2026-12-09
 topics:     [genealogy, open data]
 author:     Martin Beneš
 tags:
