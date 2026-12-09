@@ -35,11 +35,27 @@ layout: default
 
 	<div class="row">
 		<div class="col-md-12">
+			{% if page.title_cs %}
+			<!-- bilingual post: the content holds both versions, the switch shows one -->
+			<div class="lang-switch" role="group" aria-label="Language / Jazyk">
+				<button type="button" data-set-lang="en" aria-pressed="true">English</button>
+				<button type="button" data-set-lang="cs" aria-pressed="false" lang="cs">Česky</button>
+			</div>
+			<h1><span data-lang="en">{{ page.title }}</span><span data-lang="cs" lang="cs" hidden>{{ page.title_cs }}</span></h1>
+			{% if page.subtitle %}<p class="lead text-muted"><span data-lang="en">{{ page.subtitle }}</span><span data-lang="cs" lang="cs" hidden>{{ page.subtitle_cs }}</span></p>{% endif %}
+			{% else %}
 			<h1>{{ page.title }}</h1>
 			{% if page.subtitle %}<p class="lead text-muted">{{ page.subtitle }}</p>{% endif %}
+			{% endif %}
 			<strong>{{ page.author }}</strong><br />
 			<small>
+				{% if page.title_cs %}
+				{% assign months_cs = "ledna,února,března,dubna,května,června,července,srpna,září,října,listopadu,prosince" | split: "," %}
+				{% assign month_index = page.date | date: "%-m" | minus: 1 %}
+				<time datetime="{{ page.date | date_to_xmlschema }}"><span data-lang="en">{{ page.date | date: "%b %d, %Y" }}</span><span data-lang="cs" lang="cs" hidden>{{ page.date | date: "%-d" }}. {{ months_cs[month_index] }} {{ page.date | date: "%Y" }}</span></time>
+				{% else %}
 				<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %d, %Y" }}</time>
+				{% endif %}
 			</small>
 			{% for topic in page.topics %}<span class="topic-tag">{{ topic }}</span>{% endfor %}
 			<hr />
@@ -50,7 +66,36 @@ layout: default
 			<article class="article-text">
 				{{ content }}
 			</article>
+			{% if page.title_cs %}
+			<p class="post-back"><a href="/stories"><span data-lang="en">&larr; All stories</span><span data-lang="cs" lang="cs" hidden>&larr; Všechny příběhy</span></a></p>
+			{% else %}
 			<p class="post-back"><a href="/stories">&larr; All stories</a></p>
+			{% endif %}
 		</div>
 	</div>
 </div>
+
+{% if page.title_cs %}
+<script>
+	// language switch: ?lang=cs in the address opens the Czech version
+	(function () {
+		var buttons = document.querySelectorAll('[data-set-lang]');
+		function setLang(lang) {
+			document.querySelectorAll('[data-lang]').forEach(function (el) {
+				el.hidden = el.getAttribute('data-lang') !== lang;
+			});
+			buttons.forEach(function (b) {
+				b.setAttribute('aria-pressed', b.getAttribute('data-set-lang') === lang);
+			});
+			document.documentElement.lang = lang;
+			var url = new URL(window.location.href);
+			if (lang === 'en') { url.searchParams.delete('lang'); } else { url.searchParams.set('lang', lang); }
+			window.history.replaceState(null, '', url);
+		}
+		buttons.forEach(function (b) {
+			b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang')); });
+		});
+		if (new URLSearchParams(window.location.search).get('lang') === 'cs') { setLang('cs'); }
+	})();
+</script>
+{% endif %}

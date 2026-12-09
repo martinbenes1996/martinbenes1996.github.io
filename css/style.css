@@ -337,3 +337,29 @@ small + .topic-tag {
     overflow-x: auto;
     overflow-y: hidden;
 }
+
+/* language switch on bilingual posts */
+.lang-switch {
+    float: right;
+    margin-top: 20px;
+    white-space: nowrap;
+}
+.lang-switch button {
+    padding: 0.1em 0.8em;
+    font-size: 0.85em;
+    color: #777;
+    background: none;
+    border: 1px solid #ddd;
+}
+.lang-switch button:first-child {
+    border-radius: 1em 0 0 1em;
+}
+.lang-switch button:last-child {
+    margin-left: -1px;
+    border-radius: 0 1em 1em 0;
+}
+.lang-switch button[aria-pressed="true"] {
+    color: #fff;
+    background: #777;
+    border-color: #777;
+}
