@@ -306,6 +306,13 @@ small + .topic-tag {
     max-width: 100%;
     height: auto;
 }
+/* images with captions get room above and below */
+.article-text figure {
+    margin: 2.5em 0;
+}
+.article-text figcaption {
+    margin-top: 0.6em;
+}
 /* wide tables scroll sideways inside their own box instead of widening the page */
 .article-text table {
     display: block;
