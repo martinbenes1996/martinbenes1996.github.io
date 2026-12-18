@@ -17,7 +17,7 @@ tags:
 Our grave in the cemetery of Troubsko has been our family's as long as anyone can remember.
 For decades, its headstone said only *Rodina Cihlářova* -- "the Cihlář family".
 No names, no dates.
-This is the story of how I found out who is buried there, and how that search turned into a book: *Kterak se Cihlářovi dostali do Bosonoh* (How the Cihlářs came to Bosonohy).
+This is the story of how I found out who is buried there, and how that search turned into a book: *Kterak se Cihlářovi dostali do Bosonoh* (How the Cihlářs came to Bosonohy; paperback ISBN <a href="https://katalog.recek.nkp.cz/titles/fb5f280c-9eb8-4bc8-9559-f6fb7f0aa65a" target="_blank" rel="noopener">978-80-11-09634-2</a>, PDF e-book ISBN 978-80-11-09635-9).
 
 
 ## A birth certificate (2010)
@@ -63,7 +63,7 @@ Only Josef (\*1882) and František grew up.
 
 <figure>
 <img src="/img/family_book_files/teleci_1887.jpg" width="100%" alt="Birth register of Telecí, 1887, with the entry of František Cihlář annotated"/>
-<figcaption>Birth register of Telecí, 1887. The first entry is my great-great-grandfather František Cihlář (*1887).</figcaption>
+<figcaption>Birth register of Telecí, 1887. The first entry is my great-great-grandfather František Cihlář (*1887).<br/><small>Source: Státní oblastní archiv v Hradci Králové, Sbírka matrik Východočeského kraje, sign. 7584 (poř. č. 11256), matrika narozených Telecí 1857–1908, strana 73.</small></figcaption>
 </figure>
 
 1. **Born** 13 January 1887, **baptized** 16 January 1887, with the signature of the baptizing priest below.
@@ -133,7 +133,7 @@ His wedding record clearly says that his mother is alive.
 
 <figure>
 <img src="/img/family_book_files/bosonohy_1907.jpg" width="100%" alt="Marriage register of Bosonohy, 1907, with the entry of Josef Cihlář annotated"/>
-<figcaption>Marriage register of Bosonohy, 1907. The first entry is Josef Cihlář (*1882) and Františka Suchá (*1887).</figcaption>
+<figcaption>Marriage register of Bosonohy, 1907. The first entry is Josef Cihlář (*1882) and Františka Suchá (*1887).<br/><small>Source: Moravský zemský archiv v Brně, fond E 67 Sbírka matrik, kniha č. 1973, římskokatolický farní úřad Troubsko, matrika oddaných svazek V., oddíl pro Bosonohy, strana 104.</small></figcaption>
 </figure>
 
 1. **Entry number** on the page.
@@ -180,7 +180,7 @@ The whole branch was gone within fifteen years, most of it to tuberculosis.
 <figure>
 <img src="/img/family_book_files/bosonohy_1922.jpg" width="100%" alt="Death register of Bosonohy, 1922, with the entry of Josef Cihlář annotated"/>
 <figcaption>Death register of Bosonohy, 1922. The highlighted entry is Josef Cihlář (*1882).
-The parish continues in the same book from Austria-Hungary, so the annotations are in german.</figcaption>
+The parish continues in the same book from Austria-Hungary, so the annotations are in german.<br/><small>Source: Moravský zemský archiv v Brně, fond E 67 Sbírka matrik, kniha č. 1977, římskokatolický farní úřad Troubsko, matrika zemřelých svazek IV., oddíl pro Bosonohy, strana 210.</small></figcaption>
 </figure>
 
 1. **Entry number** 24.
@@ -254,7 +254,7 @@ If there is one thing to take away: ask, while you still can.
 Náš hrob na hřbitově v Troubsku patří naší rodině od nepaměti.
 Na náhrobku po desetiletí stálo jen *Rodina Cihlářova*.
 Žádná jména, žádná data.
-Tohle je příběh o tom, jak jsem zjistil, kdo v tom hrobě leží, a jak z tohoto pátrání vznikla kniha *Kterak se Cihlářovi dostali do Bosonoh*.
+Tohle je příběh o tom, jak jsem zjistil, kdo v tom hrobě leží, a jak z tohoto pátrání vznikla kniha *Kterak se Cihlářovi dostali do Bosonoh* (ISBN <a href="https://katalog.recek.nkp.cz/titles/fb5f280c-9eb8-4bc8-9559-f6fb7f0aa65a" target="_blank" rel="noopener">978-80-11-09634-2</a> pro brožované vydání, ISBN 978-80-11-09635-9 pro e-knihu v PDF).
 
 
 ## Rodný list (2010)
@@ -300,7 +300,7 @@ Dospělosti se dožili jen Josef (\*1882) a František.
 
 <figure>
 <img src="/img/family_book_files/teleci_1887.jpg" width="100%" alt="Matrika narozených Telecí z roku 1887 s vyznačeným zápisem Františka Cihláře"/>
-<figcaption>Matrika narozených, Telecí, 1887. První zápis je můj prapraděda František Cihlář (*1887).</figcaption>
+<figcaption>Matrika narozených, Telecí, 1887. První zápis je můj prapraděda František Cihlář (*1887).<br/><small>Zdroj: Státní oblastní archiv v Hradci Králové, Sbírka matrik Východočeského kraje, sign. 7584 (poř. č. 11256), matrika narozených Telecí 1857–1908, strana 73.</small></figcaption>
 </figure>
 
 1. Dne 13. ledna 1887 **narozen** a dne 16. ledna 1887 **pokřtěn**. Jméno křtícího kněze.
@@ -370,7 +370,7 @@ V záznamu o jeho sňatku jasně stojí, že jeho matka žije.
 
 <figure>
 <img src="/img/family_book_files/bosonohy_1907.jpg" width="100%" alt="Matrika oddaných Bosonohy z roku 1907 s vyznačeným zápisem Josefa Cihláře"/>
-<figcaption>Matrika oddaných Bosonohy, 1907. První zápis je Josef Cihlář (*1882) a Františka Suchá (*1887).</figcaption>
+<figcaption>Matrika oddaných Bosonohy, 1907. První zápis je Josef Cihlář (*1882) a Františka Suchá (*1887).<br/><small>Zdroj: Moravský zemský archiv v Brně, fond E 67 Sbírka matrik, kniha č. 1973, římskokatolický farní úřad Troubsko, matrika oddaných svazek V., oddíl pro Bosonohy, strana 104.</small></figcaption>
 </figure>
 
 1. **Pořadové číslo** zápisu na stránce.
@@ -417,7 +417,7 @@ Celá větev rodiny vymřela během patnácti let, většinou kvůli tuberkulóz
 <figure>
 <img src="/img/family_book_files/bosonohy_1922.jpg" width="100%" alt="Matrika zemřelých Bosonohy z roku 1922 s vyznačeným zápisem Josefa Cihláře"/>
 <figcaption>Matrika zemřelých Bosonohy, 1922. Vyznačený zápis je Josef Cihlář (*1882).
-Farnost pokračuje ve stejné knize z dob Rakouska-Uherska, takže záhlaví jsou německy.</figcaption>
+Farnost pokračuje ve stejné knize z dob Rakouska-Uherska, takže záhlaví jsou německy.<br/><small>Zdroj: Moravský zemský archiv v Brně, fond E 67 Sbírka matrik, kniha č. 1977, římskokatolický farní úřad Troubsko, matrika zemřelých svazek IV., oddíl pro Bosonohy, strana 210.</small></figcaption>
 </figure>
 
 1. **Pořadové číslo** 24.

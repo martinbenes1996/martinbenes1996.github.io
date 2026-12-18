@@ -9,7 +9,7 @@
 - title: Steganalysis exploiting JPEG block padding
   authors: [Martin Beneš, Friedrich Hartmann, Rainer Böhme]
   venue: IEEE WIFS 2026
-  pdf: pending
+  pdf: https://informationsecurity.uibk.ac.at/pdfs/BHB2026_JPA.pdf
   code: https://github.com/uibk-uncover/JPA
   demo: https://informationsecurity.uibk.ac.at/assets/artefacts/JPA.html
   publisher: pending
